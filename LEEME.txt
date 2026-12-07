@@ -1,0 +1,19 @@
+PÁGINA EDUCATIVA: RAFA, SAÚL Y GEMA
+
+Archivos:
+- index.html (Rafa)
+- saul.html (Saúl)
+- gema.html (Gema)
+- styles.css
+- script.js
+- carpeta assets con ilustraciones SVG
+
+Para probar:
+1. Extrae el ZIP.
+2. Abre index.html en el navegador.
+3. Usa los botones Rafa, Saúl y Gema para cambiar de sección.
+
+Para publicar:
+Sube todos los archivos y la carpeta assets juntos a tu servicio de hosting (por ejemplo, Netlify o GitHub Pages). No subas solamente index.html.
+
+Incluye tres estilos de color distintos, diseño adaptable a celular, ilustraciones originales y un quiz de cuatro preguntas con calificación automática.
